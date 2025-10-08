@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "121858087743",
+    "project_id": "wb11-df6b2",
+    "storage_bucket": "wb11-df6b2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:121858087743:android:845edc00421ed41a9e918a",
+        "android_client_info": {
+          "package_name": "com.example.wb12"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCID2OAzoyB7yN7AGQWlAm1Xz5923Ova6k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
